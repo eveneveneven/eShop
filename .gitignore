@@ -491,3 +491,5 @@ $RECYCLE.BIN/
 /playwright/.auth/
 /user.json
 .azure
+/src/Catalog.API/Catalog.API.json
+/src/Catalog.API/Catalog.API_v2.json
